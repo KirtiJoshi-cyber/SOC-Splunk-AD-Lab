@@ -107,15 +107,7 @@ I requested a service ticket for a deliberately weak account, found it in Splunk
 
 👉 Attack, Detect, Defend walkthrough
 
-🧠 Sysmon Endpoint Monitoring
-Sysmon Event ID	Description
-1	Process creation
-3	Network connection
-index=endpoint source="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
-| table _time, Computer, User, CommandLine, ParentCommandLine
-| sort -_time
 
-Sysmon events
 ### 3. 🧠 Sysmon Endpoint Monitoring
 
 Deployed Sysmon on Windows 10 endpoint to gain deeper visibility into process execution and network activity.
