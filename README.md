@@ -132,12 +132,13 @@ index=endpoint source="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ## 📊 Splunk Dashboards
 
-> 📸 ![Brute force alert](screenshots/brutef.png)
-![Failed login stats](screenshots/Failed%20Login%20Stats.png)
-![Sysmon events](screenshots/Sysmon%20Events.png)
-![Dashboard 1](screenshots/Dashboard1.png)
-![Dashboard 2](screenshots/Dashboard2.png)
-![Dashboard 3](screenshots/Dashboard3.png) — see `/screenshots` folder*
+> 📸
+> ![Brute force alert](screenshots/brutef.png)
+> ![Failed login stats](screenshots/Failed%20Login%20Stats.png)
+> ![Sysmon events](screenshots/Sysmon%20Events.png)
+> ![Dashboard 1](screenshots/Dashboard1.png)
+> ![Dashboard 2](screenshots/Dashboard2.png)
+> ![Dashboard 3](screenshots/Dashboard3.png) 
 
 Dashboards built in Splunk:
 - **Authentication Overview** – Login success vs failure over time
