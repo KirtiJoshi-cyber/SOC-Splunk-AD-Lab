@@ -101,7 +101,21 @@ index=endpoint EventCode=4625
 **Result:** Alert successfully triggered during simulated Kali brute force attack.
 
 ---
+🔥 Kerberoasting (T1558.003)
 
+I requested a service ticket for a deliberately weak account, found it in Splunk, then hardened the account from RC4 to AES-256 with a long random password.
+
+👉 Attack, Detect, Defend walkthrough
+
+🧠 Sysmon Endpoint Monitoring
+Sysmon Event ID	Description
+1	Process creation
+3	Network connection
+index=endpoint source="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
+| table _time, Computer, User, CommandLine, ParentCommandLine
+| sort -_time
+
+Sysmon events
 ### 3. 🧠 Sysmon Endpoint Monitoring
 
 Deployed Sysmon on Windows 10 endpoint to gain deeper visibility into process execution and network activity.
